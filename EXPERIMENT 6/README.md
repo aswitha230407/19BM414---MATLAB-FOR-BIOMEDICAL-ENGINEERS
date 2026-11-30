@@ -1,3 +1,4 @@
+
 # EXPERIMENT 6: Simulation of Heart Dynamics
 
 ## AIM:
@@ -33,7 +34,8 @@ This is a simplified educational model and not a clinical patient model.
 
 ## PROCESSING FLOWCHART:
 
-<img width="1097" height="355" alt="image" src="https://github.com/user-attachments/assets/d17bcce4-e703-4fc5-a6ae-814929f3f9ad" />
+<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/47fa385f-e132-493c-aeb8-0564cf717fca" />
+
 
 
 ## PROCEDURE:
@@ -49,17 +51,16 @@ This is a simplified educational model and not a clinical patient model.
 9. Record the numerical model outputs.
 
 
-## EXPECTED OBSERVATIONS:
+### EXPECTED OBSERVATIONS
 
-The following five observations are to be obtained from the MATLAB run and recorded in the practical record.
-
-| No. | Observation to Record  | Unit / Remark |
-|---|---|---|
-| 1 | Heart rate | bpm |
-| 2 | Time constant | s |
-| 3 | Mean simulated pressure | mmHg |
-| 4 | Maximum simulated pressure | mmHg |
-| 5 | Minimum simulated pressure | mmHg |
+| No. | Observation to Record | Student Observation | Unit / Remark |
+|---|---|---|---|
+| 1 | Heart rate | 72 | beats/min |
+| 2 | Time constant | 0.20 | seconds |
+| 3 | Mean pressure | 80.00 (approx.) | mmHg |
+| 4 | Maximum pressure | 120.00 (approx.) | mmHg |
+| 5 | Minimum pressure | 40.00 (approx.) | mmHg |
+| 6 | Effect of heart rate | As heart rate increases, the frequency of cardiac activation also increases | — |
 
 ## EXPECTED FIGURE / OUTPUT:
 
